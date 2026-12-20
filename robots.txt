@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mitesh-bhagat.github.io/mitesh-portfolio/sitemap.xml
