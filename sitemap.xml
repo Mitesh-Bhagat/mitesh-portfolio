@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <url>
+        <loc>https://mitesh-bhagat.github.io/mitesh-portfolio/</loc>
+    </url>
+
+    <url>
+        <loc>https://mitesh-bhagat.github.io/mitesh-portfolio/work-gallery.html</loc>
+    </url>
+
+</urlset>
+<!---
+Important: I intentionally excluded PCE-Page.html 
+because it is now a redirect page. 
+Only the two canonical pages should be listed.
+-->
